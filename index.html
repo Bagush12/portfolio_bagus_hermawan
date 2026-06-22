@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bagus Hermawan — IoT Engineer &amp; R&amp;D</title>
+<meta name="description" content="Portofolio Bagus Hermawan, IoT Engineer &amp; Research and Development. Merancang sistem embedded, sensor, cloud IoT, dan solusi smart device end-to-end.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background circuit canvas -->
+<canvas id="circuit-bg"></canvas>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <span class="logo-bracket"></span>Bagus Hermawan<span class="logo-bracket"></span>
+    </a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#home" class="nav-link active" data-link>Home</a>
+      <a href="#about" class="nav-link" data-link>Tentang</a>
+      <a href="#experience" class="nav-link" data-link>Proyek</a>
+      <a href="#skills" class="nav-link" data-link>Skill</a>
+      <a href="#certs" class="nav-link" data-link>Sertifikasi</a>
+      <a href="#contact" class="nav-link" data-link>Kontak</a>
+    </nav>
+    <a href="#contact" class="btn btn-ghost nav-cta">Hubungi Saya</a>
+    <button class="burger" id="burger" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="container hero-inner">
+    <p class="eyebrow mono" data-reveal>SYSTEM.STATUS → <span class="blink">ONLINE</span></p>
+    <h1 class="hero-title" data-reveal>
+      Bagus<br>Hermawan
+    </h1>
+    <div class="hero-role mono" data-reveal>
+      <span class="prompt">&gt;</span>
+      <span id="typed-role"></span><span class="cursor">_</span>
+    </div>
+    <p class="hero-desc" data-reveal>
+      Lulusan S1 Teknik Informatika yang merancang, membangun, dan men-deploy
+      solusi Internet of Things end-to-end — dari riset &amp; prototyping hingga integrasi
+      hardware-software dan produk siap pakai.
+    </p>
+    <div class="hero-actions" data-reveal>
+      <a href="#experience" class="btn btn-primary">Lihat Proyek <span class="arrow">→</span></a>
+      <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+    </div>
+    <div class="hero-stats" data-reveal>
+      <div class="stat">
+        <span class="stat-num" data-count="3.88">0</span>
+        <span class="stat-label mono">IPK Lulusan</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="10">0</span>
+        <span class="stat-label mono">Proyek IoT</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="7">0</span>
+        <span class="stat-label mono">Sertifikasi</span>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Gulir ke bawah">
+    <span class="scroll-line"></span>
+    <span class="mono">SCROLL</span>
+  </a>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="container">
+    <p class="section-tag mono" data-reveal>TENTANG SAYA</p>
+    <div class="about-grid">
+      <div class="about-text" data-reveal>
+        <p>
+          Saya adalah lulusan S1 Teknik Informatika dengan IPK 3.88, berpengalaman sebagai
+          <strong>IoT Engineer</strong> sekaligus <strong>Research &amp; Development</strong> dalam
+          pengembangan solusi berbasis Internet of Things. Saya terbiasa merancang, mengembangkan,
+          dan mengimplementasikan proyek IoT secara end-to-end — mulai dari riset, prototyping,
+          integrasi hardware &amp; software, hingga deployment produk.
+        </p>
+        <p>
+          Beberapa solusi yang pernah saya kembangkan antara lain <strong>IoT for Billiard</strong>,
+          <strong>Playbox IoT</strong>, <strong>CarSecure</strong>, <strong>Solvya Smart Home</strong>,
+          <strong>Smart Battle Drink Machine</strong>, dan <strong>Drainage Agriculture Technology</strong> —
+          untuk meningkatkan efisiensi operasional, keamanan, dan mendukung transformasi digital
+          di berbagai sektor.
+        </p>
+        <p>
+          Selain kemampuan teknis pada <em>embedded system</em>, sensor &amp; aktuator,
+          <em>cloud IoT</em>, keamanan IoT, dan integrasi aplikasi, saya juga terbiasa bekerja
+          dalam tim lintas disiplin, melakukan problem solving, serta mengelola pengembangan
+          produk berbasis teknologi — didukung kemampuan leadership, project management, dan
+          innovation management.
+        </p>
+      </div>
+      <div class="about-panel" data-reveal>
+        <div class="panel-header mono">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="panel-title">profile.json</span>
+        </div>
+        <pre class="panel-body mono"><code><span class="tk-punc">{</span>
+  <span class="tk-key">"nama"</span><span class="tk-punc">:</span> <span class="tk-str">"Bagus Hermawan"</span><span class="tk-punc">,</span>
+  <span class="tk-key">"peran"</span><span class="tk-punc">:</span> <span class="tk-str">"IoT Engineer & R&D"</span><span class="tk-punc">,</span>
+  <span class="tk-key">"pendidikan"</span><span class="tk-punc">:</span> <span class="tk-str">"S1 Teknik Informatika"</span><span class="tk-punc">,</span>
+  <span class="tk-key">"ipk"</span><span class="tk-punc">:</span> <span class="tk-num">3.88</span><span class="tk-punc">,</span>
+  <span class="tk-key">"fokus"</span><span class="tk-punc">:</span> <span class="tk-punc">[</span>
+    <span class="tk-str">"Embedded Systems"</span><span class="tk-punc">,</span>
+    <span class="tk-str">"Sensor & Aktuator"</span><span class="tk-punc">,</span>
+    <span class="tk-str">"Cloud IoT"</span><span class="tk-punc">,</span>
+    <span class="tk-str">"Keamanan IoT"</span><span class="tk-punc">,</span>
+    <span class="tk-str">"Integrasi Aplikasi"</span>
+  <span class="tk-punc">],</span>
+  <span class="tk-key">"siap_kontribusi"</span><span class="tk-punc">:</span> <span class="tk-bool">true</span>
+<span class="tk-punc">}</span></code></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE / PROJECTS (signature circuit trace timeline) ===== -->
+<section class="experience" id="experience">
+  <div class="container">
+    <p class="section-tag mono" data-reveal>PENGALAMAN PROYEK</p>
+    <h2 class="section-title" data-reveal>Jalur sinyal dari <span class="accent">ide menjadi alat</span>.</h2>
+    <p class="section-sub" data-reveal>Setiap proyek di bawah ini adalah node pada jalur yang sama: riset → prototyping → integrasi → deployment.</p>
+
+    <div class="trace-timeline" id="trace-timeline">
+      <svg class="trace-line" id="trace-svg" viewBox="0 0 4 1000" preserveAspectRatio="none">
+        <line x1="2" y1="0" x2="2" y2="1000" />
+      </svg>
+
+      <!-- Project nodes -->
+      <article class="trace-item" data-reveal>
+        <div class="trace-node"><span class="node-led"></span></div>
+        <div class="trace-card">
+          <span class="trace-index mono">01</span>
+          <h3>I Airport Technology (I-ART)</h3>
+          <p class="role mono">Research &amp; Development · IoT Engineer</p>
+          <p>Riset dan pengembangan sistem IoT untuk mendukung operasional bandara berbasis sensor terintegrasi.</p>
+        </div>
+      </article>
+
+      <article class="trace-item" data-reveal>
+        <div class="trace-node"><span class="node-led"></span></div>
+        <div class="trace-card">
+          <span class="trace-index mono">02</span>
+          <h3>Smart Home with Telegram</h3>
+          <p class="role mono">Research &amp; Development · IoT Engineer</p>
+          <p>Sistem kendali rumah pintar yang terintegrasi dengan bot Telegram untuk monitoring &amp; kontrol jarak jauh.</p>
+        </div>
+      </article>
+
+      <article class="trace-item" data-reveal>
+        <div class="trace-node"><span class="node-led"></span></div>
+        <div class="trace-card">
+          <span class="trace-index mono">03</span>
+          <h3>SIPIDI — Sistem Pintar Dispenser</h3>
+          <p class="role mono">Research &amp; Development · IoT Engineer</p>
+          <p>Dispenser pintar dengan notifikasi otomatis via Telegram untuk efisiensi penggunaan air.</p>
+        </div>
+      </article>
+
+      <article class="trace-item" data-reveal>
+        <div class="trace-node"><span class="node-led"></span></div>
+        <div class="trace-card">
+          <span class="trace-index mono">04</span>
+          <h3>Smart Battle Drink Machine</h3>
+          <p class="role mono">Research &amp; Development · IoT Engineer</p>
+          <p>Mesin minuman otomatis berbasis IoT dengan kontrol takaran dan monitoring stok real-time.</p>
+        </div>
+      </article>
+
+      <article class="trace-item" data-reveal>
+        <div class="trace-node"><span class="node-led"></span></div>
+        <div class="trace-card">
+          <span class="trace-index mono">05</span>
+          <h3>IoT Cat Feeder</h3>
+          <p class="role mono">Research &amp; Development · IoT Engineer</p>
+          <p>Alat pemberi pakan kucing otomatis terjadwal dengan kontrol &amp; monitoring dari aplikasi.</p>
+        </div>
+      </article>
+
+      <article class="trace-item" data-reveal>
+        <div class="trace-node"><span class="node-led"></span></div>
+        <div class="trace-card">
+          <span class="trace-index mono">06</span>
+          <h3>DAT — Drainage Agriculture Technology</h3>
+          <p class="role mono">Research &amp; Development · IoT Engineer</p>
+          <p>Teknologi drainase pertanian berbasis sensor untuk mengoptimalkan irigasi dan hasil panen.</p>
+        </div>
+      </article>
+
+      <article class="trace-item" data-reveal>
+        <div class="trace-node"><span class="node-led"></span></div>
+        <div class="trace-card">
+          <span class="trace-index mono">07</span>
+          <h3>IoT for Billiard</h3>
+          <p class="role mono">Research &amp; Development · IoT Engineer</p>
+          <p>Sistem digitalisasi meja billiard: timer, billing, dan monitoring penggunaan secara otomatis.</p>
+        </div>
+      </article>
+
+      <article class="trace-item" data-reveal>
+        <div class="trace-node"><span class="node-led"></span></div>
+        <div class="trace-card">
+          <span class="trace-index mono">08</span>
+          <h3>Playbox IoT</h3>
+          <p class="role mono">Research &amp; Development · IoT Engineer</p>
+          <p>Perangkat hiburan interaktif berbasis IoT dengan kontrol dan konektivitas terpusat.</p>
+        </div>
+      </article>
+
+      <article class="trace-item" data-reveal>
+        <div class="trace-node"><span class="node-led"></span></div>
+        <div class="trace-card">
+          <span class="trace-index mono">09</span>
+          <h3>CarSecure</h3>
+          <p class="role mono">Research &amp; Development · IoT Engineer</p>
+          <p>Sistem keamanan kendaraan berbasis IoT dengan deteksi &amp; notifikasi real-time ke pemilik.</p>
+        </div>
+      </article>
+
+      <article class="trace-item" data-reveal>
+        <div class="trace-node"><span class="node-led"></span></div>
+        <div class="trace-card">
+          <span class="trace-index mono">10</span>
+          <h3>Solvya — Smart Home</h3>
+          <p class="role mono">Research &amp; Development · IoT Engineer</p>
+          <p>Ekosistem smart home terintegrasi untuk kenyamanan, efisiensi energi, dan keamanan rumah.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="skills" id="skills">
+  <div class="container">
+    <p class="section-tag mono" data-reveal>KEMAMPUAN</p>
+    <h2 class="section-title" data-reveal>Teknis kuat, <span class="accent">manajerial matang</span>.</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card" data-reveal>
+        <span class="skill-icon mono">[M]</span>
+        <h3>Leadership &amp; Management</h3>
+        <ul>
+          <li>Project management Agile &amp; strategic planning</li>
+          <li>Product lifecycle management (ide → prototipe → produksi → scaling)</li>
+          <li>Menyusun roadmap pengembangan produk sesuai tren teknologi</li>
+          <li>Coaching &amp; mentoring tim engineer</li>
+        </ul>
+      </div>
+
+      <div class="skill-card" data-reveal>
+        <span class="skill-icon mono">[&lt;/&gt;]</span>
+        <h3>Technical &amp; Engineering</h3>
+        <ul>
+          <li>Programming: C/C++, Python</li>
+          <li>Integrasi sensor &amp; aktuator, PCB design</li>
+          <li>Validasi fungsionalitas, keamanan &amp; reliability perangkat IoT</li>
+          <li>Embedded systems &amp; cloud IoT</li>
+        </ul>
+      </div>
+
+      <div class="skill-card" data-reveal>
+        <span class="skill-icon mono">[i]</span>
+        <h3>Inovasi &amp; Strategi Produk</h3>
+        <ul>
+          <li>Mendorong riset teknologi baru &amp; peluang paten</li>
+          <li>Analisis kebutuhan pelanggan &amp; positioning produk IoT</li>
+          <li>Adaptif terhadap AI, Big Data, Edge Computing, 5G</li>
+        </ul>
+      </div>
+
+      <div class="skill-card" data-reveal>
+        <span class="skill-icon mono">[Σ]</span>
+        <h3>Problem Solving</h3>
+        <ul>
+          <li>Critical thinking pada tantangan teknis &amp; bisnis</li>
+          <li>Kolaborasi lintas disiplin dalam tim</li>
+          <li>Debugging sistem hardware-software secara end-to-end</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATIONS ===== -->
+<section class="certs" id="certs">
+  <div class="container">
+    <p class="section-tag mono" data-reveal>PELATIHAN &amp; SERTIFIKASI</p>
+    <h2 class="section-title" data-reveal>Tervalidasi secara <span class="accent">industri</span>.</h2>
+
+    <div class="certs-grid">
+      <div class="cert-card" data-reveal><span class="cert-mark mono">✓</span><p>BNSP Junior Network Administrator</p></div>
+      <div class="cert-card" data-reveal><span class="cert-mark mono">✓</span><p>IT Essentials</p></div>
+      <div class="cert-card" data-reveal><span class="cert-mark mono">✓</span><p>Programming Essentials in Python</p></div>
+      <div class="cert-card" data-reveal><span class="cert-mark mono">✓</span><p>IoT Security</p></div>
+      <div class="cert-card" data-reveal><span class="cert-mark mono">✓</span><p>CyberOps Associate</p></div>
+      <div class="cert-card" data-reveal><span class="cert-mark mono">✓</span><p>Oracle Big Data</p></div>
+      <div class="cert-card" data-reveal><span class="cert-mark mono">✓</span><p>IoT: Connecting Things</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="container contact-inner">
+    <p class="section-tag mono" data-reveal>KONTAK</p>
+    <h2 class="section-title" data-reveal>Mari bangun <span class="accent">produk IoT</span> berikutnya.</h2>
+    <p class="section-sub" data-reveal>Terbuka untuk peluang kolaborasi, riset, maupun posisi IoT Engineer / R&amp;D. Kirim pesan dan saya akan merespons secepatnya.</p>
+
+    <div class="contact-grid">
+      <form class="contact-form" id="contact-form" data-reveal>
+        <div class="form-row">
+          <label class="mono" for="name">NAMA</label>
+          <input type="text" id="name" name="name" placeholder="Nama Anda" required>
+        </div>
+        <div class="form-row">
+          <label class="mono" for="email">EMAIL</label>
+          <input type="email" id="email" name="email" placeholder="email@contoh.com" required>
+        </div>
+        <div class="form-row">
+          <label class="mono" for="message">PESAN</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Kirim Pesan <span class="arrow">→</span></button>
+        <p class="form-status mono" id="form-status"></p>
+      </form>
+
+      <div class="contact-info" data-reveal>
+        <div class="info-item">
+          <span class="mono info-label">EMAIL</span>
+          <a href="mailto:bagush449@email.com">bagush449@email.com</a>
+        </div>
+        <div class="info-item">
+          <span class="mono info-label">LOKASI</span>
+          <span>Indonesia</span>
+        </div>
+        <div class="info-item">
+          <span class="mono info-label">FOKUS</span>
+          <span>IoT Engineering · Research &amp; Development</span>
+        </div>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/bagus-hermawan-416510302?utm_source=share_via&utm_content=profile&utm_medium=member_ios" class="social-link mono" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <span class="mono">© <span id="year"></span> Bagus Hermawan</span>
+    <span class="mono footer-tag">IoT Engineering &amp; Research and Development</span>
+  </div>
+</footer>
+
+<button id="back-to-top" class="back-to-top" aria-label="Kembali ke atas">↑</button>
+
+<script src="index.js"></script>
+</body>
+</html>
